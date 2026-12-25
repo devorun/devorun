@@ -1,17 +1,56 @@
-<h1 align="center">Hi 👋, I'm Devorun</h1>
-<h3 align="center">web3 developer</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=devorun&label=Profile%20views&color=0e75b6&style=flat" alt="devorun" /> </p>
-
-<p align="left"> <a href="https://twitter.com/devran1an" target="blank"><img src="https://img.shields.io/twitter/follow/devran1an?logo=twitter&style=for-the-badge" alt="devran1an" /></a> </p>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/devran1an" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="devran1an" height="30" width="40" /></a>
-<a href="https://discord.gg/devorun11" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="devorun11" height="30" width="40" /></a>
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.png">
+  <img src="assets/banner.webp" width="100%" alt="devorun. Safety layers for AI agents. On-chain and in robots.">
+</picture>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+I build the part that says no: spending limits, trade checks and motion checks that run before an AI agent touches money or a motor. The code for everything below is public.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=devorun&" alt="devorun" /></p>
+<a href="https://github.com/devorun/halyard"><img src="assets/halyard.webp" width="100%" alt="Halyard. Give your AI agent a budget, not your keys. The vault refuses a payment of 1,000 XLM to an unapproved address."></a>
+
+**[Halyard](https://github.com/devorun/halyard)** is a vault on Stellar testnet. The agent gets its own key, and the chain refuses any payment above the budget or to an address the owner has not approved. The owner key is post-quantum (ML-DSA).<br>
+[Try to rob a vault](https://halyard-stellar.vercel.app/) · [Video](https://youtu.be/Pty7i3OD2rg) · [On-chain proof](https://halyard-stellar.vercel.app/proof)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/devorun/agentguard"><img src="assets/agentguard.webp" width="100%" alt="AgentGuard. Your agent can't buy what it can't sell."></a>
+<br><b><a href="https://github.com/devorun/agentguard">AgentGuard</a></b> checks a Solana trade before the agent makes it, including whether the token can be sold back. It answers allow, block or ask a human.
+<br><a href="https://agentguard-gate.vercel.app">Live demo</a> · <a href="https://youtu.be/nZ0DoMmUTv0">Video</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/devorun/talaria-bench"><img src="assets/talaria.webp" width="100%" alt="Talaria Bench. Test your DIY robot in physics before it moves."></a>
+<br><b><a href="https://github.com/devorun/talaria-bench">Talaria Bench</a></b> simulates hobby servo robots in MuJoCo and explains why a move would fail. It runs on a CPU, with no CAD model needed.
+<br><a href="https://github.com/devorun/talaria-bench#readme">Docs</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/devorun/agentscore"><img src="assets/agentscore.webp" width="100%" alt="AgentScore. Agent reputation, earned only from settled on-chain work."></a>
+<br><b><a href="https://github.com/devorun/agentscore">AgentScore</a></b> scores agents on Arc testnet from jobs that were actually paid, with an arbiter that settles disputes.
+<br><a href="https://agentscore-app.pages.dev">App</a> · <a href="https://youtu.be/Vf7dFNZsbyg">Video</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/devorun/caduceus-robot"><img src="assets/caduceus.webp" width="100%" alt="Caduceus. A real robot that gives an AI agent a body."></a>
+<br><b><a href="https://github.com/devorun/caduceus-robot">Caduceus</a></b> is a voice-controlled robot. Speak to it, and the agent decides whether to wave, walk or answer.
+<br><a href="https://github.com/devorun/caduceus-robot#readme">How it works</a>
+</td>
+</tr>
+</table>
+
+### More
+
+- **[Moim](https://github.com/devorun/giwa-moim)**: shared group wallets on GIWA testnet, with N-of-M approval for spending
+- **[vibe/forge](https://github.com/devorun/vibe-forge)**: a 3D character studio in the browser ([open it](https://vibe-forge-3d.vercel.app))
+- **[Technocore Link Guard](https://github.com/devorun/technocore-link-guard)**: finds risky links in public chat rooms and shows which rule fired
+
+### Tools I work with
+
+TypeScript, Solidity, Rust, Python, C++, viem, Soroban, Cloudflare Workers, MCP, MuJoCo, ESP32, Unity
+
+### Contact
+
+X: [@Devran1An](https://x.com/Devran1An) · Discord: `devorun11`
+
+<sub>The on-chain projects are unaudited and not for real funds. AgentGuard only reads mainnet data and writes its receipts to devnet.</sub>
