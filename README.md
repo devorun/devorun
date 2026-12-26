@@ -46,7 +46,7 @@ Merged work in 10 open source projects:
 <br><a href="https://agentscore-app.pages.dev">App</a> · <a href="https://youtu.be/Vf7dFNZsbyg">Video</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/devorun/caduceus-robot"><img src="assets/caduceus.webp" width="100%" alt="Caduceus. The real one: foam board, foil and four servos."></a>
+<a href="https://github.com/devorun/caduceus-robot"><img src="assets/caduceus.webp" width="100%" alt="Caduceus. A voice-controlled robot made of foam board and foil, waving next to a photo of the real one."></a>
 <br><b><a href="https://github.com/devorun/caduceus-robot">Caduceus</a></b> is a voice-controlled robot. Speak to it, and the agent decides whether to wave, walk or answer.
 <br><a href="https://github.com/devorun/caduceus-robot#readme">How it works</a>
 </td>
