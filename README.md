@@ -4,15 +4,20 @@ I build the part that says no: spending limits, trade checks and motion checks t
 
 ### Contributor to
 
-[25+ pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Adevorun+-user%3Adevorun) merged upstream, including:
+Merged work in 10 open source projects:
 
-- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent/pull/153671)**: Talaria Bench in the plugin catalog, plus CLI and Nix fixes
-- **[FhenixProtocol/cofhesdk](https://github.com/FhenixProtocol/cofhesdk/pull/454)**: proving worker recovery, ABI decoding and access control fixes
-- **[tempoxyz/pytempo](https://github.com/tempoxyz/pytempo/pull/90)**: stricter decoding of malformed addresses
-- **[0xMiden/node](https://github.com/0xMiden/node/pull/2589)**: RPC input validation and clearer genesis errors
-- **[nansen-ai/nansen-cli](https://github.com/nansen-ai/nansen-cli/pull/582)**: private file permissions for local session data
-
-Also OpenSea's seaport-js, Agent Commerce Kit, the Machine Payments Protocol specs and GIWA's node.
+| Project | Merged | What I worked on |
+|---|---|---|
+| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | [15 commits](https://github.com/NousResearch/hermes-agent/commits?author=devorun) | Secret redaction in logs, cron data loss, dashboard, email, Slack and WeCom fixes; Talaria Bench in the plugin catalog |
+| **[FhenixProtocol/cofhesdk](https://github.com/FhenixProtocol/cofhesdk)** | [7 PRs](https://github.com/FhenixProtocol/cofhesdk/pulls?q=is%3Apr+is%3Amerged+author%3Adevorun) | Proving worker recovery, ABI decoding, access control |
+| **[tempoxyz/pytempo](https://github.com/tempoxyz/pytempo)** | [4 PRs](https://github.com/tempoxyz/pytempo/pulls?q=is%3Apr+is%3Amerged+author%3Adevorun) | Stricter decoding of malformed addresses, token view helpers |
+| **[0xMiden/node](https://github.com/0xMiden/node)** | [3 PRs](https://github.com/0xMiden/node/pulls?q=is%3Apr+is%3Amerged+author%3Adevorun) | RPC input validation, clearer genesis errors |
+| **[nansen-ai/nansen-cli](https://github.com/nansen-ai/nansen-cli)** | [2 PRs](https://github.com/nansen-ai/nansen-cli/pulls?q=is%3Apr+is%3Amerged+author%3Adevorun) | Private file permissions, response cache fix |
+| **[tempoxyz/mpp-specs](https://github.com/tempoxyz/mpp-specs)** | [2 PRs](https://github.com/tempoxyz/mpp-specs/pulls?q=is%3Apr+is%3Amerged+author%3Adevorun) | Machine Payments Protocol specification |
+| **[agentcommercekit/ack](https://github.com/agentcommercekit/ack)** | [2 PRs](https://github.com/agentcommercekit/ack/pulls?q=is%3Apr+is%3Amerged+author%3Adevorun) | Credential proof tests, JWT docs |
+| **[ProjectOpenSea/seaport-js](https://github.com/ProjectOpenSea/seaport-js)** | [1 PR](https://github.com/ProjectOpenSea/seaport-js/pulls?q=is%3Apr+is%3Amerged+author%3Adevorun) | Order validation tests |
+| **[giwa-io/node](https://github.com/giwa-io/node)** | [1 PR](https://github.com/giwa-io/node/pulls?q=is%3Apr+is%3Amerged+author%3Adevorun) | Persistent peer identity across restarts |
+| **[logos-co/logos-docs](https://github.com/logos-co/logos-docs)** | [1 PR](https://github.com/logos-co/logos-docs/pulls?q=is%3Apr+is%3Amerged+author%3Adevorun) | Documentation |
 
 ### Projects
 
