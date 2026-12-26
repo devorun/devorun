@@ -39,7 +39,19 @@ I build the part that says no: spending limits, trade checks and motion checks t
 </tr>
 </table>
 
-### More
+### Merged into other projects
+
+[25+ pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Adevorun+-user%3Adevorun) merged upstream, including:
+
+- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent/pull/153671)**: Talaria Bench in the plugin catalog, plus CLI and Nix fixes
+- **[FhenixProtocol/cofhesdk](https://github.com/FhenixProtocol/cofhesdk/pull/454)**: proving worker recovery, ABI decoding and access control fixes
+- **[tempoxyz/pytempo](https://github.com/tempoxyz/pytempo/pull/90)**: stricter decoding of malformed addresses
+- **[0xMiden/node](https://github.com/0xMiden/node/pull/2589)**: RPC input validation and clearer genesis errors
+- **[nansen-ai/nansen-cli](https://github.com/nansen-ai/nansen-cli/pull/582)**: private file permissions for local session data
+
+Also OpenSea's seaport-js, Agent Commerce Kit, the Machine Payments Protocol specs and GIWA's node.
+
+### More projects
 
 - **[Moim](https://github.com/devorun/giwa-moim)**: shared group wallets on GIWA testnet, with N-of-M approval for spending
 - **[vibe/forge](https://github.com/devorun/vibe-forge)**: a 3D character studio in the browser ([open it](https://vibe-forge-3d.vercel.app))
