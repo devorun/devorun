@@ -8,7 +8,7 @@ Merged work in 10 open source projects:
 
 | Project | Merged | What I worked on |
 |---|---|---|
-| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | [15 commits](https://github.com/NousResearch/hermes-agent/commits?author=devorun) | Secret redaction in logs, cron data loss, dashboard, email, Slack and WeCom fixes; Talaria Bench in the plugin catalog |
+| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | [15 commits](https://github.com/NousResearch/hermes-agent/commits?author=devorun) | Secret redaction, cron data loss, dashboard, email, Slack and WeCom fixes; Talaria Bench in the plugin catalog |
 | **[FhenixProtocol/cofhesdk](https://github.com/FhenixProtocol/cofhesdk)** | [7 PRs](https://github.com/FhenixProtocol/cofhesdk/pulls?q=is%3Apr+is%3Amerged+author%3Adevorun) | Proving worker recovery, ABI decoding, access control |
 | **[tempoxyz/pytempo](https://github.com/tempoxyz/pytempo)** | [4 PRs](https://github.com/tempoxyz/pytempo/pulls?q=is%3Apr+is%3Amerged+author%3Adevorun) | Stricter decoding of malformed addresses, token view helpers |
 | **[0xMiden/node](https://github.com/0xMiden/node)** | [3 PRs](https://github.com/0xMiden/node/pulls?q=is%3Apr+is%3Amerged+author%3Adevorun) | RPC input validation, clearer genesis errors |
